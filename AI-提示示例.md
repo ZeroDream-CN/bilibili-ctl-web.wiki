@@ -21,4 +21,6 @@
 ### 效果演示
 DeepSeek 是真的牛逼（笑
 
+提示词还有待改进，示例里的提示词还是有概率误伤一些正常评论的。
+
 ![image](https://github.com/user-attachments/assets/7d2a8d42-7d18-4482-8a50-6c02394314b4)
